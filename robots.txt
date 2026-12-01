@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://centreciviclespailesroquetes.vilanovailageltru.info/sitemap.xml
