@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://centreciviclespailesroquetes.vilanovailageltru.info/sitemap.xml
+Sitemap: https://centre-civic-l-espai-les-roquetes.vilanovailageltru.info/sitemap.xml

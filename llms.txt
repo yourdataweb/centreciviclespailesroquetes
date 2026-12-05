@@ -1,10 +1,10 @@
 # Centre Cívic L'Espai Les Roquetes
 
-> Espai per a esdeveniments a Carrer d'Antoni Gaudí, 5, Les Roquetes del Garraf. Centre Cívic L'Espai Les Roquetes, amb atenció directa i telèfon de contacte.
+> Espai per a esdeveniments a Carrer d'Antoni Gaudí, 5, , Les Roquetes del Garraf. Centre Cívic L'Espai Les Roquetes, amb atenció directa i telèfon de contacte.
 
 Espai per a esdeveniments · Vilanova i la Geltrú.
 
-Centre Cívic L'Espai Les Roquetes és espai per a esdeveniments a Carrer d'Antoni Gaudí, 5, a Les Roquetes del Garraf.
+Centre Cívic L'Espai Les Roquetes és espai per a esdeveniments a Carrer d'Antoni Gaudí, 5, , a Les Roquetes del Garraf.
 El que es fa aquí es fa amb qui ho necessita al davant: s'escolta què cal, es diu què es pot fer i es treballa amb el temps que necessita cada cas.
 
 ## Què s'hi fa
@@ -47,11 +47,11 @@ Trucar, explicar què cal i acordar quan es fa.
 
 ## Languages
 
-- [Català](https://centreciviclespailesroquetes.vilanovailageltru.info/) — default
-- [Español](https://centreciviclespailesroquetes.vilanovailageltru.info/es/)
-- [English](https://centreciviclespailesroquetes.vilanovailageltru.info/en/)
+- [Català](https://centre-civic-l-espai-les-roquetes.vilanovailageltru.info/) — default
+- [Español](https://centre-civic-l-espai-les-roquetes.vilanovailageltru.info/es/)
+- [English](https://centre-civic-l-espai-les-roquetes.vilanovailageltru.info/en/)
 
 ## Canonical
 
-- Home: https://centreciviclespailesroquetes.vilanovailageltru.info
-- Sitemap: https://centreciviclespailesroquetes.vilanovailageltru.info/sitemap.xml
+- Home: https://centre-civic-l-espai-les-roquetes.vilanovailageltru.info
+- Sitemap: https://centre-civic-l-espai-les-roquetes.vilanovailageltru.info/sitemap.xml
